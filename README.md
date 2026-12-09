@@ -36,6 +36,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0678-valid-parenthesis-string](https://github.com/chehakbahl/leetcode-dsa/tree/master/0678-valid-parenthesis-string) |
 | [0856-score-of-parentheses](https://github.com/chehakbahl/leetcode-dsa/tree/master/0856-score-of-parentheses) |
 | [1021-remove-outermost-parentheses](https://github.com/chehakbahl/leetcode-dsa/tree/master/1021-remove-outermost-parentheses) |
+| [3884-first-matching-character-from-both-ends](https://github.com/chehakbahl/leetcode-dsa/tree/master/3884-first-matching-character-from-both-ends) |
 ## Binary Tree
 |  |
 | ------- |
@@ -76,6 +77,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/chehakbahl/leetcode-dsa/tree/master/0005-longest-palindromic-substring) |
 | [0202-happy-number](https://github.com/chehakbahl/leetcode-dsa/tree/master/0202-happy-number) |
+| [3884-first-matching-character-from-both-ends](https://github.com/chehakbahl/leetcode-dsa/tree/master/3884-first-matching-character-from-both-ends) |
 ## Floyd's Cycle Finding Algorithm
 |  |
 | ------- |

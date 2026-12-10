@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/chehakbahl/leetcode-dsa/tree/master/0001-two-sum) |
 | [0033-search-in-rotated-sorted-array](https://github.com/chehakbahl/leetcode-dsa/tree/master/0033-search-in-rotated-sorted-array) |
 | [0035-search-insert-position](https://github.com/chehakbahl/leetcode-dsa/tree/master/0035-search-insert-position) |
+| [2011-final-value-of-variable-after-performing-operations](https://github.com/chehakbahl/leetcode-dsa/tree/master/2011-final-value-of-variable-after-performing-operations) |
 | [3483-unique-3-digit-even-numbers](https://github.com/chehakbahl/leetcode-dsa/tree/master/3483-unique-3-digit-even-numbers) |
 | [3904-smallest-stable-index-ii](https://github.com/chehakbahl/leetcode-dsa/tree/master/3904-smallest-stable-index-ii) |
 ## Prefix Sum
@@ -36,6 +37,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0678-valid-parenthesis-string](https://github.com/chehakbahl/leetcode-dsa/tree/master/0678-valid-parenthesis-string) |
 | [0856-score-of-parentheses](https://github.com/chehakbahl/leetcode-dsa/tree/master/0856-score-of-parentheses) |
 | [1021-remove-outermost-parentheses](https://github.com/chehakbahl/leetcode-dsa/tree/master/1021-remove-outermost-parentheses) |
+| [2011-final-value-of-variable-after-performing-operations](https://github.com/chehakbahl/leetcode-dsa/tree/master/2011-final-value-of-variable-after-performing-operations) |
 | [3884-first-matching-character-from-both-ends](https://github.com/chehakbahl/leetcode-dsa/tree/master/3884-first-matching-character-from-both-ends) |
 ## Binary Tree
 |  |
@@ -134,4 +136,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0678-valid-parenthesis-string](https://github.com/chehakbahl/leetcode-dsa/tree/master/0678-valid-parenthesis-string) |
 | [3723-maximize-sum-of-squares-of-digits](https://github.com/chehakbahl/leetcode-dsa/tree/master/3723-maximize-sum-of-squares-of-digits) |
+## Simulation
+|  |
+| ------- |
+| [2011-final-value-of-variable-after-performing-operations](https://github.com/chehakbahl/leetcode-dsa/tree/master/2011-final-value-of-variable-after-performing-operations) |
 <!---LeetCode Topics End-->

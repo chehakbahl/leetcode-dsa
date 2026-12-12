@@ -17,12 +17,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Tree
 |  |
 | ------- |
+| [0113-path-sum-ii](https://github.com/chehakbahl/leetcode-dsa/tree/master/0113-path-sum-ii) |
 | [0257-binary-tree-paths](https://github.com/chehakbahl/leetcode-dsa/tree/master/0257-binary-tree-paths) |
 | [0572-subtree-of-another-tree](https://github.com/chehakbahl/leetcode-dsa/tree/master/0572-subtree-of-another-tree) |
 | [0700-search-in-a-binary-search-tree](https://github.com/chehakbahl/leetcode-dsa/tree/master/0700-search-in-a-binary-search-tree) |
 ## Depth-First Search
 |  |
 | ------- |
+| [0113-path-sum-ii](https://github.com/chehakbahl/leetcode-dsa/tree/master/0113-path-sum-ii) |
 | [0257-binary-tree-paths](https://github.com/chehakbahl/leetcode-dsa/tree/master/0257-binary-tree-paths) |
 | [0572-subtree-of-another-tree](https://github.com/chehakbahl/leetcode-dsa/tree/master/0572-subtree-of-another-tree) |
 ## String Matching
@@ -42,6 +44,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Tree
 |  |
 | ------- |
+| [0113-path-sum-ii](https://github.com/chehakbahl/leetcode-dsa/tree/master/0113-path-sum-ii) |
 | [0257-binary-tree-paths](https://github.com/chehakbahl/leetcode-dsa/tree/master/0257-binary-tree-paths) |
 | [0572-subtree-of-another-tree](https://github.com/chehakbahl/leetcode-dsa/tree/master/0572-subtree-of-another-tree) |
 | [0700-search-in-a-binary-search-tree](https://github.com/chehakbahl/leetcode-dsa/tree/master/0700-search-in-a-binary-search-tree) |
@@ -52,6 +55,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Backtracking
 |  |
 | ------- |
+| [0113-path-sum-ii](https://github.com/chehakbahl/leetcode-dsa/tree/master/0113-path-sum-ii) |
 | [0257-binary-tree-paths](https://github.com/chehakbahl/leetcode-dsa/tree/master/0257-binary-tree-paths) |
 ## Binary Search Tree
 |  |

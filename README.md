@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/chehakbahl/leetcode-dsa/tree/master/0001-two-sum) |
 | [0033-search-in-rotated-sorted-array](https://github.com/chehakbahl/leetcode-dsa/tree/master/0033-search-in-rotated-sorted-array) |
 | [0035-search-insert-position](https://github.com/chehakbahl/leetcode-dsa/tree/master/0035-search-insert-position) |
+| [0055-jump-game](https://github.com/chehakbahl/leetcode-dsa/tree/master/0055-jump-game) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/chehakbahl/leetcode-dsa/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/chehakbahl/leetcode-dsa/tree/master/2011-final-value-of-variable-after-performing-operations) |
 | [3483-unique-3-digit-even-numbers](https://github.com/chehakbahl/leetcode-dsa/tree/master/3483-unique-3-digit-even-numbers) |
@@ -139,6 +140,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/chehakbahl/leetcode-dsa/tree/master/0005-longest-palindromic-substring) |
 | [0032-longest-valid-parentheses](https://github.com/chehakbahl/leetcode-dsa/tree/master/0032-longest-valid-parentheses) |
+| [0055-jump-game](https://github.com/chehakbahl/leetcode-dsa/tree/master/0055-jump-game) |
 | [0678-valid-parenthesis-string](https://github.com/chehakbahl/leetcode-dsa/tree/master/0678-valid-parenthesis-string) |
 ## Manacher
 |  |
@@ -147,6 +149,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Greedy
 |  |
 | ------- |
+| [0055-jump-game](https://github.com/chehakbahl/leetcode-dsa/tree/master/0055-jump-game) |
 | [0678-valid-parenthesis-string](https://github.com/chehakbahl/leetcode-dsa/tree/master/0678-valid-parenthesis-string) |
 | [3723-maximize-sum-of-squares-of-digits](https://github.com/chehakbahl/leetcode-dsa/tree/master/3723-maximize-sum-of-squares-of-digits) |
 ## Simulation
